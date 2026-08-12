@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8ff">
+  <meta name="description" content="Three friendly English learning games for vocabulary and grammar practice.">
+  <title>Bright English Games</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header"><a class="logo" href="index.html" aria-label="Bright English Games home"><span>BE</span> Bright English</a><span class="header-note">Learn through play</span></header>
+  <main>
+    <section class="hero" aria-labelledby="page-title"><p class="eyebrow">English practice made playful</p><h1 id="page-title">Choose your next adventure</h1><p>Build vocabulary, master verb forms, and explore English grammar with three complete interactive games.</p></section>
+    <section class="games" aria-label="English games">
+      <article class="game-card forest-card"><div class="card-art forest-art" role="img" aria-label="A wizard in an enchanted forest"><span class="moon">✦</span><span class="wizard">🧙</span></div><div class="card-content"><span class="level">Grammar · A2–B1</span><h2>Forest of Tenses</h2><p>Use Past Simple and Present Perfect spells to defeat magical creatures and restore the forest.</p><div class="card-actions"><a class="play" href="MonstersAndMagician/index.html">Play</a><button class="how" data-game="forest" type="button">How to Play</button></div></div></article>
+      <article class="game-card bag-card"><div class="card-art bag-art" role="img" aria-label="A colorful school backpack"><span class="mini-bag"><i></i><b>ABC</b></span><span class="spark spark-one">✦</span><span class="spark spark-two">★</span></div><div class="card-content"><span class="level">Vocabulary · A1–A2</span><h2>Pack Your Bag</h2><p>Solve school-word clues, customize your backpack, and collect a bright badge for every answer.</p><div class="card-actions"><a class="play" href="PackYourBag/index.html">Play</a><button class="how" data-game="bag" type="button">How to Play</button></div></div></article>
+      <article class="game-card tilda-card"><div class="card-art tilda-art"><img src="PastSimpleIrregular/assets/tilda-cartoon.png" alt="Tilda, a friendly apricot dog"></div><div class="card-content"><span class="level">Irregular verbs · A2</span><h2>Tilda’s Dream Park</h2><p>Practice irregular Past Simple verbs, earn stars, and help Tilda build five wonderful park zones.</p><div class="card-actions"><a class="play" href="PastSimpleIrregular/index.html">Play</a><button class="how" data-game="tilda" type="button">How to Play</button></div></div></article>
+    </section>
+  </main>
+  <footer><p>Three games. One friendly place to practice English.</p></footer>
+  <dialog id="instructions" aria-labelledby="instruction-title"><div class="dialog-top"><span class="dialog-mark" aria-hidden="true">?</span><button id="close-dialog" type="button" aria-label="Close instructions">×</button></div><h2 id="instruction-title"></h2><div id="instruction-copy"></div><div class="dialog-actions"><button class="how" id="dialog-close-action" type="button">Close</button><a class="play" id="dialog-play" href="#">Play Now</a></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>

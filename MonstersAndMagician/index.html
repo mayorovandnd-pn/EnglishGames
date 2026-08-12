@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#24150f">
+  <title>Forest of Tenses</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="game" class="game" aria-live="polite">
+    <div class="forest forest-back" aria-hidden="true"></div>
+    <div class="sunbeams" aria-hidden="true"></div>
+    <div id="motes" class="motes" aria-hidden="true"></div>
+
+    <header id="hud" class="hud hidden">
+      <div id="lives" class="lives" aria-label="3 lives"></div>
+      <div class="progress-wrap">
+        <span id="stageLabel">Clearing 1 / 10</span>
+        <div class="rune-track"><i id="runeFill"></i></div>
+      </div>
+      <div class="hud-actions">
+        <button id="bookBtn" class="round-btn" aria-label="Open spellbook" title="Spellbook">📖</button>
+        <button id="soundBtn" class="round-btn" aria-label="Turn sound off" title="Sound">🔊</button>
+        <button id="pauseBtn" class="round-btn" aria-label="Pause game" title="Pause">Ⅱ</button>
+      </div>
+    </header>
+
+    <section id="world" class="world hidden" aria-label="Battle scene">
+      <div id="journeyBanner" class="journey-banner" aria-live="polite"><span>Following the rune trail…</span><i></i></div>
+      <div id="hero" class="hero hero-a" aria-label="Young wizard">
+        <div class="hero-shadow"></div><div class="cape"></div><div class="head"><i></i></div>
+        <div class="hat"><b></b></div><div class="body"></div><div class="staff"><i></i></div>
+      </div>
+      <div id="beam" class="beam" aria-hidden="true"></div>
+      <div id="projectile" class="projectile" aria-hidden="true"></div>
+      <div id="monsterWrap" class="monster-wrap">
+        <div id="speech" class="speech"></div>
+        <div id="monster" class="monster moss" aria-label="Monster">
+          <i class="horn h1"></i><i class="horn h2"></i><div class="monster-face"><b></b><b></b><em></em></div><span class="monster-prop"></span>
+        </div>
+        <div id="bossShield" class="boss-shield hidden" aria-label="Boss shield"></div>
+      </div>
+      <div id="rewardDrop" class="reward-drop" aria-hidden="true"></div>
+    </section>
+
+    <aside id="inventory" class="inventory hidden" aria-label="Artifact inventory"></aside>
+
+    <section id="battlePanel" class="battle-panel hidden">
+      <div class="panel-heading"><span id="monsterName">Mossy Hopper</span><span id="promptLabel">Choose a spell</span></div>
+      <div id="question" class="question"></div>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback" role="status"></div>
+    </section>
+
+    <section id="titleScreen" class="overlay title-screen">
+      <div class="title-card">
+        <p class="eyebrow">AN ENGLISH ADVENTURE</p>
+        <h1>Forest <small>of</small> Tenses</h1>
+        <p class="lede">Travel through the ancient forest. Use Past Simple and Present Perfect spells to defeat magical creatures!</p>
+        <div class="hero-choice" role="radiogroup" aria-label="Choose your wizard">
+          <button class="hero-pick selected" data-hero="hero-a" role="radio" aria-checked="true"><span class="avatar a">★</span>Amber Mage</button>
+          <button class="hero-pick" data-hero="hero-b" role="radio" aria-checked="false"><span class="avatar b">✦</span>Moon Mage</button>
+        </div>
+        <button id="startBtn" class="primary">Start adventure <span>→</span></button>
+        <div class="title-links">
+          <button id="helpBtn" class="secondary" type="button">How to Play</button>
+          <a class="secondary link-button" href="../index.html">All Games</a>
+        </div>
+        <p class="controls">Mouse / touch • Keys 1–3 to answer • Click artifacts to use them</p>
+      </div>
+    </section>
+
+    <section id="modal" class="overlay modal hidden" aria-modal="true" role="dialog">
+      <div id="modalCard" class="modal-card"></div>
+    </section>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
